@@ -1,6 +1,7 @@
 # sai-map
 
-Concrete Core 的自由相机版本，可在浏览器中查看。
+ep参考用 https://wuyansuo.github.io/sai-map/
+简易自由相机，供美术老师们截图参考用。
 
 ## 操作
 
@@ -10,10 +11,6 @@ Concrete Core 的自由相机版本，可在浏览器中查看。
 - 按钮切换昼夜或重置视角
 
 开场约 16 秒后进入自由视角。需要支持 WebGL 2 的浏览器。
-
-## 发布到 GitHub Pages
-
-将此目录中的文件上传到仓库根目录。在仓库 Settings → Pages 中，将 Build and deployment 的 Source 设为 Deploy from a branch，选择 main 和 / (root)。
 
 ## 源码与许可
 
