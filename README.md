@@ -16,6 +16,4 @@ ep参考用 https://wuyansuo.github.io/sai-map/
 
 source/ 保存对应的 TypeScript 源码及构建配置。进入该目录后运行 npm install 和 npm run dev 可开发，npm run build 可重新构建。
 
-原项目 https://github.com/kuik82281-arch/concrete-core
-
 原项目及修改版本采用 AGPL-3.0-or-later，见 LICENSE。
